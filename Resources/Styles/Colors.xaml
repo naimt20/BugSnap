@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Note: For Android please see also Platforms\Android\Resources\values\colors.xml -->
+
+    <!-- Paleta: Azul oscuro + Naranja (nombres de color explícitos) -->
+
+    <!-- Fondo principal: azul oscuro medianoche -->
+    <Color x:Key="MidnightBlueBackground">#FF020617</Color>      <!-- Fondo global -->
+
+    <!-- Naranja vibrante (botones principales y acentos) -->
+    <Color x:Key="ElectricOrange">#FFF97316</Color>
+    <Color x:Key="ElectricOrangeDark">#FFEA580C</Color>
+    <Color x:Key="ElectricOrangeLight">#FFFDAE6B</Color>
+
+    <!-- Azul intermedio (tarjetas, elementos secundarios) -->
+    <Color x:Key="MidBlue">#FF1D4ED8</Color>
+    <Color x:Key="MidBlueLight">#FF60A5FA</Color>
+
+    <!-- Azul suave para fondos de tarjetas suaves -->
+    <Color x:Key="NavySurface">#FF0F172A</Color>
+
+    <!-- Textos: blancos y grises claros -->
+    <Color x:Key="WhiteText">#FFFFFFFF</Color>        <!-- Texto principal sobre fondo oscuro -->
+    <Color x:Key="LightGrayText">#FFE5E7EB</Color>    <!-- Texto secundario / descripciones -->
+    <Color x:Key="MutedGrayText">#FF9CA3AF</Color>
+
+    <!-- Colores básicos -->
+    <Color x:Key="White">#FFFFFFFF</Color>
+    <Color x:Key="Black">#FF000000</Color>
+
+    <!-- Escala de “grises azulados” para fondos y bordes -->
+    <Color x:Key="Gray100">#FF111827</Color>
+    <Color x:Key="Gray200">#FF1F2933</Color>
+    <Color x:Key="Gray300">#FF374151</Color>
+    <Color x:Key="Gray400">#FF4B5563</Color>
+    <Color x:Key="Gray500">#FF6B7280</Color>
+    <Color x:Key="Gray600">#FF9CA3AF</Color>
+    <Color x:Key="Gray900">#FF020617</Color>
+    <Color x:Key="Gray950">#FF02040A</Color>
+
+    <!-- Brushes principales -->
+    <SolidColorBrush x:Key="MidnightBlueBackgroundBrush" Color="{StaticResource MidnightBlueBackground}"/>
+
+    <SolidColorBrush x:Key="ElectricOrangeBrush" Color="{StaticResource ElectricOrange}"/>
+    <SolidColorBrush x:Key="ElectricOrangeDarkBrush" Color="{StaticResource ElectricOrangeDark}"/>
+    <SolidColorBrush x:Key="ElectricOrangeLightBrush" Color="{StaticResource ElectricOrangeLight}"/>
+
+    <SolidColorBrush x:Key="MidBlueBrush" Color="{StaticResource MidBlue}"/>
+    <SolidColorBrush x:Key="MidBlueLightBrush" Color="{StaticResource MidBlueLight}"/>
+
+    <SolidColorBrush x:Key="NavySurfaceBrush" Color="{StaticResource NavySurface}"/>
+
+    <SolidColorBrush x:Key="WhiteTextBrush" Color="{StaticResource WhiteText}"/>
+    <SolidColorBrush x:Key="LightGrayTextBrush" Color="{StaticResource LightGrayText}"/>
+    <SolidColorBrush x:Key="MutedGrayTextBrush" Color="{StaticResource MutedGrayText}"/>
+
+    <SolidColorBrush x:Key="WhiteBrush" Color="{StaticResource White}"/>
+    <SolidColorBrush x:Key="BlackBrush" Color="{StaticResource Black}"/>
+
+    <SolidColorBrush x:Key="Gray100Brush" Color="{StaticResource Gray100}"/>
+    <SolidColorBrush x:Key="Gray200Brush" Color="{StaticResource Gray200}"/>
+    <SolidColorBrush x:Key="Gray300Brush" Color="{StaticResource Gray300}"/>
+    <SolidColorBrush x:Key="Gray400Brush" Color="{StaticResource Gray400}"/>
+    <SolidColorBrush x:Key="Gray500Brush" Color="{StaticResource Gray500}"/>
+    <SolidColorBrush x:Key="Gray600Brush" Color="{StaticResource Gray600}"/>
+    <SolidColorBrush x:Key="Gray900Brush" Color="{StaticResource Gray900}"/>
+    <SolidColorBrush x:Key="Gray950Brush" Color="{StaticResource Gray950}"/>
+
+</ResourceDictionary>

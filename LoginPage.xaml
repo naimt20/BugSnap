@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BugSnap.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1128"
+    Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout
+        HorizontalOptions="Center"
+        Spacing="20"
+        VerticalOptions="Center">
+
+        <Image
+            HeightRequest="200"
+            HorizontalOptions="Center"
+            Source="logo.png"
+            WidthRequest="900" />
+
+        <Label
+            Margin="0,0,0,40"
+            FontAttributes="None"
+            FontSize="13"
+            HorizontalOptions="Center"
+            HorizontalTextAlignment="Center"
+            Text="Comunicación clara, Software Perfecto."
+            TextColor="#B0B8E8" />
+
+        <Button
+            BackgroundColor="#FF6200"
+            Clicked="OnStartClicked"
+            CornerRadius="28"
+            FontAttributes="Bold"
+            HeightRequest="56"
+            HorizontalOptions="Center"
+            ImageSource="cazar.png"
+            Text="Cazar Bugs"
+            TextColor="White"
+            WidthRequest="250" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

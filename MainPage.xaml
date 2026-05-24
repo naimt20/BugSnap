@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BugSnap.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1128">
+
+    <ContentPage.Content>
+        <ScrollView>
+            <VerticalStackLayout
+                Padding="24"
+                HorizontalOptions="Center"
+                MaximumWidthRequest="400"
+                VerticalOptions="Center">
+
+                <Grid RowDefinitions="Auto,Auto,*,Auto,Auto" RowSpacing="24">
+
+                    <!--  Padding responsive por dispositivo  -->
+                    <Grid.Padding>
+                        <OnIdiom x:TypeArguments="Thickness">
+                            <OnIdiom.Phone>24,24,24,24</OnIdiom.Phone>
+                            <OnIdiom.Tablet>48,48,48,48</OnIdiom.Tablet>
+                            <OnIdiom.Desktop>72,72,72,72</OnIdiom.Desktop>
+                        </OnIdiom>
+                    </Grid.Padding>
+
+                    <!--  Subtítulo  -->
+                    <Label
+                        Grid.Row="0"
+                        FontSize="19"
+                        HorizontalOptions="Center"
+                        Text="QA Reporting Tool"
+                        TextColor="#D6D6D6" />
+
+                    <!--  icono central (placeholder del logo)  -->
+                    <Image
+                        Grid.Row="1"
+                        Margin="0,0,0,0"
+                        Aspect="AspectFill"
+                        HeightRequest="220"
+                        HorizontalOptions="Center"
+                        Source="logo.png"
+                        VerticalOptions="Center"
+                        WidthRequest="220" />
+
+                    <!--  Botón principal: Capturar Bug  -->
+                    <Border
+                        Grid.Row="3"
+                        Padding="20,10"
+                        Background="#FF6D00"
+                        HeightRequest="56"
+                        HorizontalOptions="Fill"
+                        Stroke="{x:Null}"
+                        StrokeShape="RoundRectangle 28"
+                        StrokeThickness="0">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnTakePhotoTapped" />
+                        </Border.GestureRecognizers>
+
+                        <HorizontalStackLayout
+                            HorizontalOptions="Center"
+                            Spacing="12"
+                            VerticalOptions="Center">
+                            <Image
+                                Aspect="AspectFit"
+                                HeightRequest="24"
+                                Source="captur.png"
+                                WidthRequest="24" />
+                            <Label
+                                FontSize="17"
+                                Text="Capturar Bug"
+                                TextColor="Black"
+                                VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </Border>
+
+                    <!--  Botón secundario: Dictar Error  -->
+                    <Border
+                        Grid.Row="4"
+                        Margin="0,10,0,0"
+                        Padding="20,10"
+                        Background="#001A33"
+                        HeightRequest="56"
+                        HorizontalOptions="Fill"
+                        Stroke="{x:Null}"
+                        StrokeShape="RoundRectangle 24"
+                        StrokeThickness="0">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnDictateErrorTapped" />
+                        </Border.GestureRecognizers>
+
+                        <HorizontalStackLayout
+                            HorizontalOptions="Center"
+                            Spacing="12"
+                            VerticalOptions="Center">
+                            <Image
+                                Aspect="AspectFit"
+                                HeightRequest="24"
+                                Source="microfono.png"
+                                WidthRequest="24" />
+                            <Label
+                                FontSize="19"
+                                Text="Dictar Error"
+                                TextColor="White"
+                                VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </Border>
+
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

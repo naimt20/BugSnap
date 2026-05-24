@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BugSnap.BugReportPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1128">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="24,40,24,48"
+            HorizontalOptions="Center"
+            MaximumWidthRequest="400"
+            Spacing="20">
+
+            <!--  Titulo  -->
+            <Label
+                Margin="0,0,0,8"
+                FontAttributes="Bold"
+                FontSize="32"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                Text="Detalles del Bug"
+                TextColor="#FF6200" />
+
+            <!--  Selector de imagen  -->
+            <Border
+                x:Name="ImagePickerBorder"
+                BackgroundColor="#1E2A78"
+                HeightRequest="200"
+                Stroke="#FF6200"
+                StrokeShape="RoundRectangle 16"
+                StrokeThickness="1.5">
+
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnPickImageTapped" />
+                </Border.GestureRecognizers>
+
+                <Grid>
+                    <!--  Placeholder: esta visible cuando no hay imagen  -->
+                    <VerticalStackLayout
+                        x:Name="ImagePlaceholder"
+                        HorizontalOptions="Center"
+                        IsVisible="True"
+                        Spacing="10"
+                        VerticalOptions="Center">
+
+                        <Label
+                            FontSize="42"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            Text="🖼️" />
+
+                        <Label
+                            FontAttributes="Italic"
+                            FontSize="14"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            Text="Vista previa de la captura"
+                            TextColor="#B0B8E8" />
+
+                        <Label
+                            FontSize="11"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            Text="Toca para seleccionar de la galería"
+                            TextColor="#6B7EC0" />
+                    </VerticalStackLayout>
+
+                    <!--  Imagen seleccionada: oculta hasta que elejimos una  -->
+                    <Image
+                        x:Name="SelectedImage"
+                        Aspect="AspectFill"
+                        IsVisible="False" />
+                </Grid>
+            </Border>
+
+            <!--  Titulo del error  -->
+            <Border
+                BackgroundColor="#1E2A78"
+                Stroke="#2D3D9A"
+                StrokeShape="RoundRectangle 12"
+                StrokeThickness="1">
+
+                <Entry
+                    x:Name="TitleEntry"
+                    Margin="12,8"
+                    BackgroundColor="Transparent"
+                    FontSize="14"
+                    Placeholder="Título del error (ej. El botón de login no funciona)"
+                    PlaceholderColor="#6B7EC0"
+                    TextColor="White" />
+            </Border>
+
+            <!--  Descripcion  -->
+            <Border
+                BackgroundColor="#1E2A78"
+                Stroke="#2D3D9A"
+                StrokeShape="RoundRectangle 12"
+                StrokeThickness="1">
+
+                <Editor
+                    x:Name="DescriptionEditor"
+                    Margin="12,8"
+                    AutoSize="TextChanges"
+                    BackgroundColor="Transparent"
+                    FontSize="14"
+                    MinimumHeightRequest="150"
+                    Placeholder="Describe los pasos para reproducir el error..."
+                    PlaceholderColor="#6B7EC0"
+                    TextColor="White" />
+            </Border>
+
+            <!--  Indicardor de carga, oculto por defecto  -->
+            <ActivityIndicator
+                x:Name="LoadingIndicator"
+                HeightRequest="36"
+                HorizontalOptions="Center"
+                IsRunning="False"
+                IsVisible="False"
+                Color="#FF6200" />
+
+            <!--  Boton de enviar reporte  -->
+            <Button
+                x:Name="SendButton"
+                Margin="0,4,0,0"
+                BackgroundColor="#FF6200"
+                Clicked="OnSendReportClicked"
+                CornerRadius="28"
+                FontAttributes="Bold"
+                FontSize="17"
+                HeightRequest="56"
+                HorizontalOptions="Fill"
+                ImageSource="enviar.png"
+                Text="Enviar Reporte"
+                TextColor="White" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

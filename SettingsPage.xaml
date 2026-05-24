@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BugSnap.SettingsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1128">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="24,48,24,56"
+            HorizontalOptions="Center"
+            MaximumWidthRequest="400"
+            Spacing="20"
+            VerticalOptions="Center">
+
+            <!--  Titulo  -->
+            <Label
+                FontAttributes="Bold"
+                FontSize="34"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                Text="Configuración"
+                TextColor="#FF6D00" />
+
+            <!--  Descripcion  -->
+            <Label
+                Margin="0,0,0,8"
+                FontSize="14"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                Text="Conecta BugSnap con tu entorno de QA (Jira/Trello)"
+                TextColor="#94A3B8" />
+
+            <!--  Token de acceso  -->
+            <VerticalStackLayout Spacing="8">
+
+                <Label
+                    Margin="4,0,0,0"
+                    FontAttributes="Bold"
+                    FontSize="13"
+                    Text="Token de Acceso (API Key)"
+                    TextColor="#94A3B8" />
+
+                <Border
+                    BackgroundColor="#111D3C"
+                    Stroke="#1E2D5A"
+                    StrokeShape="RoundRectangle 12"
+                    StrokeThickness="1">
+
+                    <Grid ColumnDefinitions="*, Auto">
+                        <Entry
+                            x:Name="TokenEntry"
+                            Grid.Column="0"
+                            Margin="14,10"
+                            BackgroundColor="Transparent"
+                            FontSize="15"
+                            IsPassword="True"
+                            Placeholder="••••••••••••••••••••"
+                            PlaceholderColor="#3D5080"
+                            TextColor="White" />
+
+                        <Button
+                            x:Name="BotonOjo"
+                            Grid.Column="1"
+                            Margin="0,0,10,0"
+                            BackgroundColor="Transparent"
+                            Clicked="OnToggleTokenVisibilityClicked"
+                            HeightRequest="24"
+                            ImageSource="ojoabierto.png"
+                            VerticalOptions="Center"
+                            WidthRequest="24" />
+                    </Grid>
+                </Border>
+            </VerticalStackLayout>
+
+            <!--  URL del proyecto  -->
+            <VerticalStackLayout Spacing="8">
+
+                <Label
+                    Margin="4,0,0,0"
+                    FontAttributes="Bold"
+                    FontSize="13"
+                    Text="URL del Proyecto"
+                    TextColor="#94A3B8" />
+
+                <Border
+                    BackgroundColor="#111D3C"
+                    Stroke="#1E2D5A"
+                    StrokeShape="RoundRectangle 12"
+                    StrokeThickness="1">
+
+                    <Entry
+                        x:Name="UrlEntry"
+                        Margin="14,10"
+                        BackgroundColor="Transparent"
+                        FontSize="15"
+                        Keyboard="Url"
+                        Placeholder="https://tuempresa.atlassian.net/..."
+                        PlaceholderColor="#3D5080"
+                        TextColor="White" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!--  Email de Atlassian  -->
+            <VerticalStackLayout Spacing="8">
+                <Label
+                    Margin="4,0,0,0"
+                    FontAttributes="Bold"
+                    FontSize="13"
+                    Text="Email de Atlassian"
+                    TextColor="#94A3B8" />
+
+                <Border
+                    BackgroundColor="#111D3C"
+                    Stroke="#1E2D5A"
+                    StrokeShape="RoundRectangle 12"
+                    StrokeThickness="1">
+
+                    <Entry
+                        x:Name="EmailEntry"
+                        Margin="14,10"
+                        BackgroundColor="Transparent"
+                        FontSize="15"
+                        Keyboard="Email"
+                        Placeholder="tuemail@empresa.com"
+                        PlaceholderColor="#3D5080"
+                        TextColor="White" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!--  Clave del proyecto  -->
+            <VerticalStackLayout Spacing="8">
+                <Label
+                    Margin="4,0,0,0"
+                    FontAttributes="Bold"
+                    FontSize="13"
+                    Text="Clave del Proyecto (Jira)"
+                    TextColor="#94A3B8" />
+
+                <Border
+                    BackgroundColor="#111D3C"
+                    Stroke="#1E2D5A"
+                    StrokeShape="RoundRectangle 12"
+                    StrokeThickness="1">
+
+                    <Entry
+                        x:Name="ProjectEntry"
+                        Margin="14,10"
+                        BackgroundColor="Transparent"
+                        FontSize="15"
+                        Placeholder="Ej. BUG o PROJ"
+                        PlaceholderColor="#3D5080"
+                        TextColor="White"
+                        TextTransform="Uppercase" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!--  Botón de guardar  -->
+            <Button
+                Margin="0,16,0,0"
+                BackgroundColor="#FF6D00"
+                Clicked="OnSaveSettingsClicked"
+                CornerRadius="25"
+                FontAttributes="Bold"
+                FontSize="17"
+                HeightRequest="56"
+                HorizontalOptions="Fill"
+                ImageSource="guardar.png"
+                Text="Guardar Ajustes"
+                TextColor="White" />
+
+            <!--  Botón de eliminar token  -->
+            <Button
+                Margin="0,20,0,0"
+                BackgroundColor="Transparent"
+                BorderColor="#FF4444"
+                BorderWidth="1"
+                Clicked="OnClearConfigClicked"
+                Text="Desconectar cuenta de Jira"
+                TextColor="#FF4444" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
